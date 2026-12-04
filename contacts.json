@@ -1,0 +1,18 @@
+[
+    {
+        "id": "1",
+        "name": "john joe",
+        "phone": "000-333-444-12",
+        "email": "johnjoe@gmail.com",
+        "city": "nrwyork",
+        "company": "tech company"
+    },
+    {
+        "id": "2",
+        "name": "sarah khan",
+        "phone": "oooo-oooo-ooo",
+        "email": "sarahkhan@gmail.com",
+        "city": "canada",
+        "company": "tech"
+    }
+]
